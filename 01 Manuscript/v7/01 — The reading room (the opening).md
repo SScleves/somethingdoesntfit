@@ -1,4 +1,4 @@
-> Status: 🟡 v8 DRAFT — Claude, 9 Dec 2026, from Santi's 20 notes of 9 Dec. [J]. The opening. The room is empty when he arrives; the tray comes in at the end. Ends on the count and the cut. Two of Santi's notes not taken: the "man who plans" line (saved for The reading room, continued) and James swearing at the old man (given to the inside voice).
+> Status: 🟡 v8 DRAFT — Claude, 9 Dec 2026, from Santi's 20 notes of 9 Dec. [J]. The opening. The room is empty when he arrives; the tray comes in at the end. Ends on the count and the cut. Second pass: the "man who plans" exchange and the spoken "are you fucking with me" added from Santi's note. From now on the live Atlas (Read tab, text collection) is the working copy.
 
 # The reading room
 
@@ -88,15 +88,23 @@ He nodded slowly, as if that were a reasonable opening in a conversation, and sa
 
 "Well," he said, "of course I know that. You're not dead." He smiled when he said it, and to this day I can't tell you whether it was the smile of a pleasant old man making a joke or something else, and I've had a year to think about it.
 
-Are you threatening me. Are you fucking with me. You know exactly what I mean.
+"Is that a threat?" It came out louder than I meant. "Are you fucking with me? You know exactly what I mean."
 
-I didn't say any of it. I sat with my hand in my pocket and I said nothing, which is the only thing I've ever been good at, and he watched me not say it, and something in his face changed, very slightly, the way a man's face changes when he sees that the thing in front of him is going to be more interesting than he'd been told.
+He didn't flinch. He watched me with my hand in my pocket, and something in his face changed, very slightly, the way a man's face changes when he sees that the thing in front of him is going to be more interesting than he'd been told.
 
 "I think we've started on the wrong foot," he said. "Let me start again. Would it help if I told you that you're in no danger?"
 
 "It would help if it were true."
 
-"It's true. I know why you're here. I know nobody knows you're here." He let that one sit for exactly as long as it needed. "I don't say that to frighten you. I say it so that we can stop pretending, which is a thing Aylin has already asked you to do, I believe, downstairs." He turned to the woman by the window, who had not moved. "Anneke. Bring it in, would you."
+"It's true. I know why you're here. I know nobody knows you're here." He let that one sit for exactly as long as it needed. "But more importantly, James, I know you."
+
+"What does that mean?"
+
+"It means I know you're a man who plans," he said. "What I don't know is what your plan is. And that is the difference between you and the man whose appointment you've taken."
+
+I thought about the professor in his chair in March, and about the date he'd written down and not lived to keep, and I understood that I had just been told something, and that I'd been told it on purpose.
+
+"I don't say that to frighten you," he said. "I say it so that we can stop pretending, which is a thing Aylin has already asked you to do, I believe, downstairs." He turned to the woman by the window, who had not moved. "Anneke. Bring it in, would you."
 
 She got up without a word and went out through the far door, and came back with a tray.
 
